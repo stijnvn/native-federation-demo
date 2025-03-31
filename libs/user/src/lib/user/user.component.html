@@ -1,0 +1,13 @@
+@if (user()) {
+<button
+  mat-icon-button
+  aria-label="user profile"
+  [matTooltip]="user()?.name"
+  matTooltipPosition="before"
+  (click)="logOut()"
+>
+  <mat-icon>person</mat-icon>
+</button>
+} @else {
+<button mat-button (click)="logIn()">Log in</button>
+}

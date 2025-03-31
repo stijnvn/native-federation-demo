@@ -1,13 +1,12 @@
 import { Component } from '@angular/core';
+import { MatToolbar } from '@angular/material/toolbar';
 import { RouterModule } from '@angular/router';
-import { NxWelcomeComponent } from './nx-welcome.component';
+import { UserComponent } from '@native-federation-demo/user';
 
 @Component({
-  imports: [NxWelcomeComponent, RouterModule],
+  imports: [RouterModule, MatToolbar, UserComponent],
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
 })
-export class AppComponent {
-  title = 'shell';
-}
+export class AppComponent {}

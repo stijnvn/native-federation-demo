@@ -55,7 +55,16 @@
       "e2eTestRunner": "playwright",
       "linter": "eslint",
       "style": "scss",
+      "prefix": "flir",
       "unitTestRunner": "vitest"
+    },
+    "@nx/angular:library": {
+      "linter": "eslint",
+      "prefix": "flir",
+      "unitTestRunner": "vitest"
+    },
+    "@nx/angular:component": {
+      "style": "scss"
     }
   }
 }
