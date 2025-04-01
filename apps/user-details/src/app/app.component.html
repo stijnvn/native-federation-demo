@@ -1,0 +1,16 @@
+<mat-card>
+  <mat-card-header>
+    <mat-card-title>
+      {{ user()?.username }}
+    </mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <mat-form-field appearance="outline" subscriptSizing="dynamic">
+      <mat-label>Name</mat-label>
+      <input matInput placeholder="Name" [value]="user()?.name" #nameInput />
+    </mat-form-field>
+    <button mat-stroked-button (click)="updateUserName(nameInput.value)">
+      Save
+    </button>
+  </mat-card-content>
+</mat-card>

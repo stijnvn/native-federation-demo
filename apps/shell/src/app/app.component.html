@@ -3,3 +3,8 @@
   <span class="spacer"></span>
   <flir-user></flir-user>
 </mat-toolbar>
+@if (isLoggedIn()) {
+<div class="content">
+  <flir-component-loader [options]="options"></flir-component-loader>
+</div>
+}
