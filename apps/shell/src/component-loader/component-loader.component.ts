@@ -13,8 +13,9 @@ import { ComponentOptions } from './component-options';
   templateUrl: './component-loader.component.html',
 })
 export class ComponentLoaderComponent {
-  viewContainer = viewChild.required('container', { read: ViewContainerRef });
-
+  private readonly viewContainer = viewChild.required('container', {
+    read: ViewContainerRef,
+  });
   options = input.required<ComponentOptions>();
 
   constructor() {

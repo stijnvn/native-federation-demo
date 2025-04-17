@@ -5,6 +5,8 @@
 </mat-toolbar>
 @if (isLoggedIn()) {
 <div class="content">
-  <flir-component-loader [options]="options"></flir-component-loader>
+  @for (component of components ; track component.remoteEntry) {
+  <flir-component-loader [options]="component"></flir-component-loader>
+  }
 </div>
 }

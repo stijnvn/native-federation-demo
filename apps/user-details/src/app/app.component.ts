@@ -8,7 +8,7 @@ import {
 } from '@angular/material/card';
 import { MatFormField, MatInput, MatLabel } from '@angular/material/input';
 import { RouterModule } from '@angular/router';
-import { UserService } from '@native-federation-demo/user';
+import { UserService } from '@stijnvn/user';
 
 @Component({
   imports: [

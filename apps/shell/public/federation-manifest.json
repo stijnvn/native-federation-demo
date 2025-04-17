@@ -1,3 +1,4 @@
 {
-  "user-details": "http://localhost:4201/remoteEntry.json"
+  "user-details": "http://localhost:4201/remoteEntry.json",
+  "user-details-plugin": "http://localhost:4202/remoteEntry.json"
 }
