@@ -17,12 +17,16 @@ export class AppComponent {
   isLoggedIn = computed(() => this.userService.user() !== undefined);
 
   components: ComponentOptions[] = [
+    // {
+    //   remoteEntry: 'http://localhost:4201/remoteEntry.json',
+    //   exposedModule: './Component',
+    // },
+    // {
+    //   remoteEntry: 'http://localhost:4202/remoteEntry.json',
+    //   exposedModule: './Component',
+    // },
     {
-      remoteEntry: 'http://localhost:4201/remoteEntry.js',
-      exposedModule: './Component',
-    },
-    {
-      remoteEntry: 'http://localhost:4202/remoteEntry.js',
+      remoteEntry: 'http://localhost:8080/remoteEntry.json',
       exposedModule: './Component',
     },
   ];
